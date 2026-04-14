@@ -1,14 +1,17 @@
 # Portfolio Website Specification
 
 ## Concept & Vision
+
 A premium, futuristic personal portfolio that blends cutting-edge SaaS landing page aesthetics with developer portfolio functionality. The design evokes depth through 3D-inspired elements, soft glowing accents, and fluid animations—creating an experience that feels like visiting a high-end tech product page.
 
 ## Design Language
 
 ### Aesthetic Direction
+
 Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs, glassmorphism panels, and depth through layered shadows. Every element feels tangible yet ethereal.
 
 ### Color Palette
+
 - **Background Primary**: #050510 (deep space black)
 - **Background Secondary**: #0A0F1F (midnight navy)
 - **Surface**: rgba(255,255,255,0.03) (glass panels)
@@ -20,9 +23,10 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 - **Border Glow**: rgba(139, 92, 246, 0.3)
 
 ### Typography
+
 - **Primary Font**: Inter (body, UI elements)
 - **Display Font**: Space Grotesk (headings, hero text)
-- **Scale**: 
+- **Scale**:
   - Hero: 72px / 800 weight
   - H1: 48px / 700 weight
   - H2: 36px / 600 weight
@@ -31,6 +35,7 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
   - Small: 14px / 400 weight
 
 ### Spatial System
+
 - Base unit: 8px
 - Section padding: 120px vertical
 - Card padding: 32px
@@ -38,6 +43,7 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 - Border radius: 16px (cards), 12px (buttons), 24px (large panels)
 
 ### Motion Philosophy
+
 - Entrance: fade-up with 600ms ease-out, 100ms stagger
 - Hover: 300ms cubic-bezier(0.4, 0, 0.2, 1)
 - Scroll: intersection observer triggered reveals
@@ -45,6 +51,7 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 - All transitions feel weighty yet smooth
 
 ### Visual Assets
+
 - Icons: Lucide React
 - Gradient orbs: CSS radial gradients with blur
 - Background patterns: subtle dot grid pattern
@@ -53,6 +60,7 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 ## Layout & Structure
 
 ### Page Flow
+
 1. **Navbar** - Sticky glassmorphism header
 2. **Hero** - Full viewport with animated gradient orbs
 3. **About** - Split layout with floating image
@@ -66,6 +74,7 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 11. **Footer** - Minimal with glow separator
 
 ### Responsive Strategy
+
 - Desktop: Full grid layouts, all animations
 - Tablet (768px): 2-column grids, simplified parallax
 - Mobile (480px): Single column, reduced motion option
@@ -73,12 +82,14 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 ## Features & Interactions
 
 ### Navigation
+
 - Scroll-based active section highlighting
 - Smooth scroll to sections
 - Mobile hamburger with slide-in menu
 - Blur backdrop on scroll
 
 ### Hero Section
+
 - Animated text reveal on load
 - Floating gradient orbs background
 - Particle effect overlay
@@ -86,18 +97,21 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 - Scroll indicator animation
 
 ### Project Cards
+
 - Image with gradient overlay on hover
 - Tech stack badges
 - Expand animation on hover
 - Glow border effect
 
 ### Contact Form
+
 - Glassmorphism container
 - Floating label animation
 - Animated submit button
 - Success/error state feedback
 
 ### Loading Experience
+
 - Initial page loader with animated logo
 - Smooth fade-out transition
 - Content stagger reveal
@@ -105,25 +119,30 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 ## Component Inventory
 
 ### Button
+
 - States: default, hover (glow + lift), active (pressed), disabled (muted)
 - Variants: primary (gradient), secondary (outline), ghost
 
 ### Card
+
 - Glass surface with subtle border
 - Hover: lift 8px, glow border, slight scale
 - Shadow: multi-layer depth
 
 ### Navigation Link
+
 - Default: text-secondary
 - Hover: text-primary with underline animation
 - Active: gradient text
 
 ### Form Input
+
 - Glass background
 - Focus: glowing border
 - Error: red border with shake
 
 ### Section Header
+
 - Gradient text option
 - Decorative line elements
 - Subtitle fade-in
@@ -131,6 +150,7 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 ## Technical Approach
 
 ### Stack
+
 - Next.js 14 with App Router
 - TypeScript
 - Tailwind CSS
@@ -138,12 +158,14 @@ Apple-meets-Framer aesthetic: deep space backgrounds with floating gradient orbs
 - Lucide React for icons
 
 ### Architecture
+
 - App Router with client components for interactivity
 - Separate component files for each section
 - CSS custom properties for theming
 - Intersection Observer for scroll animations
 
 ### Performance
+
 - Image optimization with next/image
 - Font optimization with next/font
 - Lazy loading for below-fold content
